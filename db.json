@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "mohamed",
+      "place": "cairo",
+      "phone": "87219874312"
+    },
+    {
+      "id": "2",
+      "name": "ahmed",
+      "place": "egypt",
+      "phone": "2142353254"
+    },
+    {
+      "id": "3",
+      "name": "yousef",
+      "place": "Alex",
+      "phone": "2142353254"
+    }
+  ]
+}
